@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CUFFZIO - Your Dream Dress Awaits</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind to use Inter and custom colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-gold': '#A8793A',
+                        'secondary-pink': '#FEE2E2',
+                        'charcoal': '#1F2937',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Inter Font Link -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Smooth scrolling for navigation */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50 text-charcoal">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+            <!-- Logo -->
+            <a href="#" class="text-2xl font-bold tracking-tight text-primary-gold">CUFFZIO</a>
+            
+            <!-- Navigation Links (Hidden on small screens, shown as full links on medium/large) -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#gallery" class="text-charcoal hover:text-primary-gold transition duration-150">Attire</a>
+                <a href="#how-it-works" class="text-charcoal hover:text-primary-gold transition duration-150">How It Works</a>
+                <a href="#testimonials" class="text-charcoal hover:text-primary-gold transition duration-150">Testimonials</a>
+                <a href="#contact" class="text-charcoal hover:text-primary-gold transition duration-150">Contact</a>
+            </nav>
+            
+            <!-- CTA Button -->
+            <a href="#gallery" class="bg-primary-gold text-white px-4 py-2 rounded-full text-sm font-semibold hover:bg-opacity-90 transition duration-300 shadow-md hidden sm:block">
+                View Collection
+            </a>
+            
+            <!-- Mobile Menu Button (Placeholder for responsiveness) -->
+            <button class="md:hidden p-2 text-charcoal hover:text-primary-gold transition duration-150">
+                <!-- Hamburger Icon (inline SVG for simplicity) -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative bg-secondary-pink overflow-hidden py-24 sm:py-32">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center gap-12">
+                <!-- Text Content -->
+                <div class="md:w-1/2 text-center md:text-left">
+                    <h1 class="text-5xl sm:text-6xl font-extrabold tracking-tight leading-tight text-charcoal mb-4">
+                        RENT FOR GROOMS, <span class="text-primary-gold">BEST GROOM FOR BEST MOMENT.</span>
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8 max-w-lg mx-auto md:mx-0">
+                        Discover luxury designer tuxedos and suits for your perfect day without the cost of purchase. Style made accessible for the modern groom.
+                    </p>
+                    <div class="flex justify-center md:justify-start space-x-4">
+                        <a href="#gallery" class="bg-primary-gold text-white px-8 py-3 rounded-xl text-lg font-bold hover:bg-opacity-90 transition duration-300 shadow-lg transform hover:scale-[1.02]">
+                            Explore Attire
+                        </a>
+                        <a href="#how-it-works" class="border border-charcoal text-charcoal px-8 py-3 rounded-xl text-lg font-semibold hover:bg-charcoal hover:text-white transition duration-300">
+                            See Pricing
+                        </a>
+                    </div>
+                </div>
+                <!-- Image Placeholder -->
+                <div class="md:w-1/2">
+                     <!-- Placeholder for groom's attire image -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Dress Gallery -->
+        <section id="gallery" class="py-20 sm:py-28 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl font-bold text-charcoal mb-4">Our Featured Collection</h2>
+                <p class="text-lg text-gray-600 mb-12">Hand-picked suits, tuxedos, and kurtas for weddings, festivals, and galas.</p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    
+                    <!-- Attire Card 2: Classic Black Tailcoat (Price updated to ₹) -->
+                    <div class="bg-white rounded-xl shadow-xl overflow-hidden transform transition duration-300 hover:shadow-2xl hover:-translate-y-1">
+                        <img src="W.png" alt="Classic Black Tailcoat" class="w-full h-72 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold text-charcoal mb-2">Classic Black kurta</h3>
+                            <p class="text-gray-500 mb-4">Rental from <span class="text-primary-gold font-bold text-xl">₹999/day</span></p>
+                            <button onclick="handleRentClick('Classic Black kurta')" class="w-full bg-charcoal text-white py-3 rounded-xl font-semibold hover:bg-primary-gold transition duration-300 shadow-md">
+                                Rent Now
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Attire Card 5: Classic Black Tailcoat (Price updated to ₹) -->
+                    <div class="bg-white rounded-xl shadow-xl overflow-hidden transform transition duration-300 hover:shadow-2xl hover:-translate-y-1">
+                        <img src="K.png" alt="Classic Black Tailcoat" class="w-full h-72 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold text-charcoal mb-2">Classic Kids Suit</h3>
+                            <p class="text-gray-500 mb-4">Rental from <span class="text-primary-gold font-bold text-xl">₹999/day</span></p>
+                            <button onclick="handleRentClick('Classic Kids Suit')" class="w-full bg-charcoal text-white py-3 rounded-xl font-semibold hover:bg-primary-gold transition duration-300 shadow-md">
+                                Rent Now
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Attire Card 3: Gray Modern Suit (Price updated to ₹) -->
+                    <div class="bg-white rounded-xl shadow-xl overflow-hidden transform transition duration-300 hover:shadow-2xl hover:-translate-y-1">
+                        <img src="S.png" alt="Gray Modern Suit" class="w-full h-72 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold text-charcoal mb-2">Blue Modern Suit</h3>
+                            <p class="text-gray-500 mb-4">Rental from <span class="text-primary-gold font-bold text-xl">₹999/day</span></p>
+                            <button onclick="handleRentClick('Blue Modern Suit')" class="w-full bg-charcoal text-white py-3 rounded-xl font-semibold hover:bg-primary-gold transition duration-300 shadow-md">
+                                Rent Now
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- NEW Attire Card 4: Elegant Black Kurta Set (Image updated to use uploaded file) -->
+                    <div class="bg-white rounded-xl shadow-xl overflow-hidden transform transition duration-300 hover:shadow-2xl hover:-translate-y-1">
+                        <!-- Updated to use the uploaded file path -->
+                        <img src="BLACK.png" alt="Elegant Black Kurta Set with Embroidery" class="w-full h-72 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold text-charcoal mb-2">Elegant Black Kurta Set</h3>
+                            <p class="text-gray-500 mb-4">Rental from <span class="text-primary-gold font-bold text-xl">₹999/day</span></p>
+                            <button onclick="handleRentClick('Elegant Black Kurta Set')" class="w-full bg-charcoal text-white py-3 rounded-xl font-semibold hover:bg-primary-gold transition duration-300 shadow-md">
+                                Rent Now
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section id="how-it-works" class="py-20 sm:py-28 bg-secondary-pink">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl font-bold text-charcoal mb-12">The Simple Rental Process</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <!-- Step 1 -->
+                    <div class="p-8 bg-white rounded-xl shadow-lg">
+                        <div class="text-4xl font-extrabold text-primary-gold mb-4">1</div>
+                        <h3 class="text-2xl font-semibold text-charcoal mb-3">Browse & Reserve</h3>
+                        <p class="text-gray-600">Find the perfect attire, select your dates, and secure your reservation online.</p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="p-8 bg-white rounded-xl shadow-lg">
+                        <div class="text-4xl font-extrabold text-primary-gold mb-4">2</div>
+                        <h3 class="text-2xl font-semibold text-charcoal mb-3">Wear & Enjoy</h3>
+                        <p class="text-gray-600">Your tailored suit arrives pristine, ready for your event. Own the spotlight!</p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="p-8 bg-white rounded-xl shadow-lg">
+                        <div class="text-4xl font-extrabold text-primary-gold mb-4">3</div>
+                        <h3 class="text-2xl font-semibold text-charcoal mb-3">Easy Return</h3>
+                        <p class="text-gray-600">Place the attire in the provided pre-paid bag and drop it off. We handle the cleaning.</p>
+                    </div>
+                </div>
+                
+                <a href="#contact" class="inline-block mt-12 bg-charcoal text-white px-8 py-4 rounded-full text-lg font-bold hover:bg-primary-gold transition duration-300 shadow-xl">
+                    Start Renting Today
+                </a>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="py-20 sm:py-28 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl font-bold text-charcoal mb-12">Hear From Our Happy Customers</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div class="p-8 bg-white rounded-xl shadow-xl border-t-4 border-primary-gold text-left">
+                        <p class="italic text-lg text-gray-700 mb-4">"The tuxedo was stunning, and the rental process was flawless. It arrived early and looked brand new. CUFFZIO made my wedding day preparation stress-free!"</p>
+                        <p class="font-semibold text-charcoal">- David R.</p>
+                        <p class="text-sm text-gray-500">Groom</p>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="p-8 bg-white rounded-xl shadow-xl border-t-4 border-primary-gold text-left">
+                        <p class="italic text-lg text-gray-700 mb-4">"I saved thousands and still got to wear a designer suit for my charity gala. The fit guide was spot on. Highly recommend to anyone looking for accessible luxury."</p>
+                        <p class="font-semibold text-charcoal">- Michael B.</p>
+                        <p class="text-sm text-gray-500">Gala Attendee</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact/CTA Section (Final) -->
+        <section id="contact" class="py-20 bg-charcoal">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl font-bold text-white mb-4">Ready to find your dream outfit?</h2>
+                <p class="text-xl text-gray-300 mb-8">Contact us for styling advice or custom rental inquiries.</p>
+                <a href="mailto:info@cuffzio.com" class="bg-primary-gold text-white px-10 py-4 rounded-full text-xl font-bold hover:bg-opacity-90 transition duration-300 shadow-2xl">
+                    Get in Touch
+                </a>
+                <p class="text-gray-400 mt-8 text-sm">Email: cufzio@gmail.com  | Phone: 8089256317</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm text-gray-500">
+            <p>&copy; 2024 CUFFZIO. All rights reserved. | <a href="#" class="hover:text-primary-gold">Privacy Policy</a> | <a href="#" class="hover:text-primary-gold">Terms of Service</a></p>
+        </div>
+    </footer>
+
+    <!-- Simple JavaScript for Rent Button Interaction -->
+    <div id="message-box" class="fixed bottom-4 right-4 bg-green-500 text-white p-4 rounded-lg shadow-xl hidden transition-opacity duration-300 opacity-0" role="alert">
+        <!-- Message content will be inserted here -->
+    </div>
+
+    <script>
+        // Function to handle the "Rent Now" button click
+        function handleRentClick(dressName) {
+            const messageBox = document.getElementById('message-box');
+            
+            // 1. Update message content
+            messageBox.innerHTML = `
+                <p class="font-bold">Item Selected!</p>
+                <p class="text-sm">You've successfully started the rental process for: ${dressName}</p>
+            `;
+            
+            // 2. Show the box (fade in)
+            messageBox.classList.remove('hidden');
+            setTimeout(() => {
+                messageBox.classList.add('opacity-100');
+            }, 10); // Small delay to trigger transition
+            
+            // 3. Hide the box after 4 seconds (fade out)
+            setTimeout(() => {
+                messageBox.classList.remove('opacity-100');
+                // Use 'hidden' to physically remove it from layout after transition finishes
+                setTimeout(() => {
+                    messageBox.classList.add('hidden');
+                }, 300); 
+            }, 4000);
+        }
+    </script>
+</body>
+</html>
